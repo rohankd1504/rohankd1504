@@ -79,7 +79,7 @@ B.Tech Computer Science & Engineering · MIT School of Computing, MIT ADT Univer
 - **Google Data Analytics Professional Certificate** — Google / Coursera (Sep 2026) · [Verify](https://coursera.org/verify/professional-cert/FIOO1TET1V1C)
 - **Generative AI for Data Scientists Specialization** — IBM / Coursera (Sep 2026) · [Verify](https://coursera.org/verify/specialization/0E5LE6SPK5ZJ)
 - **GPU Programming Specialization** — Johns Hopkins University / Coursera (Sep 2026) · [Verify](https://coursera.org/verify/specialization/2HVBGIG6E1IP)
-- **Responsible & Safe AI Systems (ELITE)** — NPTEL / IIIT Hyderabad (Jul–Oct 2026) · Roll No: `NPTEL26CS145S562700249`
+- **Responsible & Safe AI Systems (ELITE)** — NPTEL / IIIT Hyderabad (Jul–Oct 2026) · [Verify](https://beta.nptel.ac.in/verify/NOC-MA06-69SN-61288)
 
 ---
 
