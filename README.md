@@ -38,39 +38,43 @@ B.Tech Computer Science & Engineering · MIT School of Computing, MIT ADT Univer
 ## Tech Stack
 
 **Languages**
-<br/>
-![C](https://img.shields.io/badge/C-0D1425?style=flat-square&logo=c&logoColor=22D3EE)
-![C++](https://img.shields.io/badge/C++-0D1425?style=flat-square&logo=cplusplus&logoColor=3B82F6)
-![Java](https://img.shields.io/badge/Java-0D1425?style=flat-square&logo=openjdk&logoColor=22D3EE)
-![Python](https://img.shields.io/badge/Python-0D1425?style=flat-square&logo=python&logoColor=3B82F6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1425?style=flat-square&logo=javascript&logoColor=22D3EE)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1425?style=flat-square&logo=typescript&logoColor=3B82F6)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" title="C" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="38" height="38" />
+</p>
 
 **Frontend & Backend**
-<br/>
-![React](https://img.shields.io/badge/React-0D1425?style=flat-square&logo=react&logoColor=22D3EE)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1425?style=flat-square&logo=tailwindcss&logoColor=3B82F6)
-![Node.js](https://img.shields.io/badge/Node.js-0D1425?style=flat-square&logo=nodedotjs&logoColor=22D3EE)
-![Express](https://img.shields.io/badge/Express.js-0D1425?style=flat-square&logo=express&logoColor=F8FAFC)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1425?style=flat-square&logo=fastapi&logoColor=22D3EE)
-![Streamlit](https://img.shields.io/badge/Streamlit-0D1425?style=flat-square&logo=streamlit&logoColor=3B82F6)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" title="React" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="38" height="38" />&nbsp;
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" title="Express.js" height="30" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" alt="Streamlit" title="Streamlit" width="38" height="38" />
+</p>
 
 **AI / ML & Databases**
-<br/>
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-0D1425?style=flat-square&logo=scikitlearn&logoColor=22D3EE)
-![Pandas](https://img.shields.io/badge/Pandas-0D1425?style=flat-square&logo=pandas&logoColor=3B82F6)
-![NumPy](https://img.shields.io/badge/NumPy-0D1425?style=flat-square&logo=numpy&logoColor=22D3EE)
-![MongoDB](https://img.shields.io/badge/MongoDB-0D1425?style=flat-square&logo=mongodb&logoColor=22D3EE)
-![Firebase](https://img.shields.io/badge/Firebase-0D1425?style=flat-square&logo=firebase&logoColor=3B82F6)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1425?style=flat-square&logo=postgresql&logoColor=22D3EE)
-![MySQL](https://img.shields.io/badge/MySQL-0D1425?style=flat-square&logo=mysql&logoColor=3B82F6)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" title="Scikit-learn" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" title="Pandas" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="38" height="38" />
+</p>
 
 **Tools**
-<br/>
-![Git](https://img.shields.io/badge/Git-0D1425?style=flat-square&logo=git&logoColor=22D3EE)
-![GitHub](https://img.shields.io/badge/GitHub-0D1425?style=flat-square&logo=github&logoColor=F8FAFC)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1425?style=flat-square&logo=visualstudiocode&logoColor=3B82F6)
-![Vite](https://img.shields.io/badge/Vite-0D1425?style=flat-square&logo=vite&logoColor=22D3EE)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="38" height="38" />&nbsp;
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" title="GitHub" height="30" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="38" height="38" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="38" height="38" />
+</p>
 
 ---
 
