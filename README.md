@@ -6,7 +6,7 @@
 
 B.Tech Computer Science & Engineering · MIT School of Computing, MIT ADT University, Pune (2023–2027)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohan-dagade-956545289/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohan-dagade/)
 [![Email](https://img.shields.io/badge/Email-rohankd1504%40gmail.com-3B82F6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohankd1504@gmail.com)
 [![Portfolio Repo](https://img.shields.io/badge/Portfolio-Source%20Code-080D1A?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/rohankd1504/portfolio)
 
