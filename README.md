@@ -8,7 +8,7 @@ B.Tech Computer Science & Engineering · MIT School of Computing, MIT ADT Univer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohan-dagade/)
 [![Email](https://img.shields.io/badge/Email-rohankd1504%40gmail.com-3B82F6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohankd1504@gmail.com)
-[![Portfolio Repo](https://img.shields.io/badge/Portfolio-Source%20Code-080D1A?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/rohankd1504/portfolio)
+[![Portfolio](https://img.shields.io/badge/Live_Portfolio-Vercel-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-rohankd1504.vercel.app/)
 
 </div>
 
@@ -30,7 +30,7 @@ B.Tech Computer Science & Engineering · MIT School of Computing, MIT ADT Univer
 | **[CareerPath AI](https://github.com/rohankd1504/careerpath-ai)** | Dual-portal recruitment & career guidance platform with resume upload/extraction, configurable ATS scoring, skill-gap analysis, and candidate ranking. | React, Tailwind CSS, Node.js, Express, Firebase, Online AI API, Ollama (local dev) | [Live Demo](https://careerpath-ai-1en.pages.dev/) · [Code](https://github.com/rohankd1504/careerpath-ai) |
 | **[AI Study Buddy](https://github.com/rohankd1504/AI-Study-Buddy)** | PDF-based AI study assistant with Google Gemini & xAI Grok APIs, automatic model fallback, persistent multi-chat history, and Markdown/math/code rendering. | React.js, Node.js, Express.js, MongoDB Atlas, Python, Gemini API, Grok API, Tailwind CSS | [Live Demo](https://ai-study-buddy-coral-tau.vercel.app/login) · [Code](https://github.com/rohankd1504/AI-Study-Buddy) |
 | **[Iris AI Studio](https://github.com/rohankd1504/iris-multiclass-classification)** | Interactive multiclass classification dashboard comparing Logistic Regression, kNN, and Decision Tree models on the Iris dataset. | Python, Scikit-learn, Streamlit, Joblib, Pandas, NumPy, Plotly | [Live Demo](https://iris-multiclass-classification-9tk759xx8ky5j6u6pbbfgd.streamlit.app/) · [Code](https://github.com/rohankd1504/iris-multiclass-classification) |
-| **[Developer Portfolio](https://github.com/rohankd1504/portfolio)** | Dark futuristic personal portfolio featuring an interactive Three.js / React Three Fiber 3D hero (Neural Lattice + 3 presets) and responsive design. | React 19, TypeScript, Vite, Tailwind CSS v4, Framer Motion, Three.js / R3F | [Code](https://github.com/rohankd1504/portfolio) |
+| **[Developer Portfolio](https://github.com/rohankd1504/portfolio)** | Dark futuristic personal portfolio featuring an interactive Three.js / React Three Fiber 3D hero (Neural Lattice + 3 presets) and responsive design. | React 19, TypeScript, Vite, Tailwind CSS v4, Framer Motion, Three.js / R3F | [Live Demo](https://portfolio-rohankd1504.vercel.app/) · [Code](https://github.com/rohankd1504/portfolio) |
 | **[CUDA Image Processing](https://github.com/rohankd1504/cuda-image-processing)** | CUDA-accelerated batch image processing using GPU parallelism and custom CUDA kernels. | CUDA, GPU Computing | [Code](https://github.com/rohankd1504/cuda-image-processing) |
 
 ---
